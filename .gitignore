@@ -1,0 +1,88 @@
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Bb]uild/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+artifacts/
+
+## .NET / MSBuild
+*.binlog
+*.dll
+*.exe
+*.pdb
+*.cache
+*.tlog
+*.lastbuildstate
+*.unsuccessfulbuild
+project.lock.json
+project.fragment.lock.json
+.vs/
+
+## Visual Studio cache / user-specific
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## Rider / ReSharper / DotSettings
+.idea/
+_ReSharper.Caches/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+## VS Code
+.vscode/
+
+## Test runner / coverage
+TestResults/
+[Tt]est[Rr]esult*/
+coverage/
+*.coverage
+*.coveragexml
+*.trx
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!packages/build/
+*.nuget.props
+*.nuget.targets
+
+## ASP.NET Core / EF
+appsettings.*.local.json
+secrets.json
+*.received.txt
+PublishProfiles/*.user
+App_Data/
+
+## Secrets / certificates
+*.pfx
+*.snk
+*.cer
+
+## Local databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+## OS
+.DS_Store
+Thumbs.db
+Desktop.ini

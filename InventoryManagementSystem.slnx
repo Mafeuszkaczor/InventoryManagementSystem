@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="InventoryManagementSystem/InventoryManagementSystem.csproj" />
+    <Project Path="InventoryManagementSystem.Application/InventoryManagementSystem.Application.csproj" />
+    <Project Path="InventoryManagementSystem.Domain/InventoryManagementSystem.Domain.csproj" />
+    <Project Path="InventoryManagementSystem.Infrastructure/InventoryManagementSystem.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/InventoryManagementSystem.UnitTests/InventoryManagementSystem.UnitTests.csproj" />
+    <Project Path="tests/InventoryManagementSystem.IntegrationTests/InventoryManagementSystem.IntegrationTests.csproj" />
+  </Folder>
+</Solution>
